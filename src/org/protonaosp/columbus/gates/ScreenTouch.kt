@@ -64,7 +64,7 @@ class ScreenTouch(context: Context, val handler: Handler) : Gate(context, handle
 
     fun startListeningForTouch() {
         if (inputEventReceiver != null) return
-        inputMonitor = InputMonitorCompat(TAG, 0)
+        inputMonitor = InputMonitorCompat(TAG, 0, context)
         inputEventReceiver =
             inputMonitor!!.getInputReceiver(
                 Looper.getMainLooper(),

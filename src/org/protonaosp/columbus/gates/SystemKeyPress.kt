@@ -59,7 +59,7 @@ class SystemKeyPress(context: Context, handler: Handler) : Gate(context, handler
 
     fun startListeningForKeyPress() {
         if (inputEventReceiver != null) return
-        inputMonitor = InputMonitorCompat(TAG, 0)
+        inputMonitor = InputMonitorCompat(TAG, 0, context)
         inputEventReceiver =
             inputMonitor!!.getInputReceiver(
                 Looper.getMainLooper(),
